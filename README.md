@@ -32,9 +32,8 @@ Every component is designed to be 3D printable and assembly-friendly. The projec
 | 7 | **Tent Base** | 1 | Main structural body — walls, floor, and housing for all internal components. Styled as a circus tent. |
 | 8 | **Trigger** | 1 | Locking and release mechanism; holds the lid shut under spring tension and disengages after a set number of turns. |
 | 9 | **Clown Figure** | 1 | The character that pops out — a stylised circus clown mounted on the internal stage. *(Planned)* |
-| 10 | **Hinge Assembly** | 1 | Pivot connecting the box lid to the tent base. *(Planned)* |
-| 11 | **Tent Roof Detail** | 1 | Decorative pointed peak or dome for the top of the enclosure. *(Planned)* |
-| 12 | **Decorative Panels** | TBD | Snap-on or printed-in stripes and pennant details for the tent exterior. *(Planned)* |
+| 10 | **Tent Roof Detail** | 1 | Decorative pointed peak or dome for the top of the enclosure. *(Planned)* |
+| 11 | **Decorative Panels** | TBD | Snap-on or printed-in stripes and pennant details for the tent exterior. *(Planned)* |
 
 ---
 
